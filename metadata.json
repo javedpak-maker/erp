@@ -1,0 +1,6 @@
+{
+  "name": "StyleIn Solutions",
+  "description": "Mobile-first QuickBooks-style invoicing, customer ledger, partial payment tracking, PDF export, and WhatsApp sharing for StyleIn Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

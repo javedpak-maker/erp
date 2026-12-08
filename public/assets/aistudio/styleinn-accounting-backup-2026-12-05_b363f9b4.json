@@ -1,0 +1,1110 @@
+{
+  "clients": [
+    {
+      "id": "client-1",
+      "monthlyRecurringPrice": 15000,
+      "name": "Mr. Amir Ghouri",
+      "domainExpiryDate": "2028-01-05",
+      "createdAt": "2025-10-12",
+      "notes": "",
+      "hostingProvider": "Style Inn Premium Server",
+      "email": "info@hafeezsons.com",
+      "domainName": "hafeezsons.com",
+      "address": "Katar Band Road, Thokar Niaz Baig, Lahore",
+      "phone": "+92 304 4335784",
+      "activeServices": [
+        "website_design",
+        "hosting",
+        "seo_optimization",
+        "software_development",
+        "social_media_managing",
+        "graphic_designing",
+        "promotional_material"
+      ],
+      "businessName": "Hafee Sons Enterprises Private Limited.",
+      "hostingExpiryDate": "2027-01-05"
+    },
+    {
+      "id": "client-1780912779311",
+      "domainExpiryDate": "2027-04-07",
+      "hostingProvider": "",
+      "activeServices": [
+        "social_media_managing",
+        "hosting"
+      ],
+      "notes": "",
+      "domainName": "",
+      "phone": "+923114083259",
+      "address": "Plot No. 208, 209, Block A1 China Scheme, Lahore, Punjab",
+      "monthlyRecurringPrice": 0,
+      "email": "info@am-lasercutting.com",
+      "businessName": "Al Madina Laser Cutting",
+      "hostingExpiryDate": "2027-04-07",
+      "createdAt": "2026-06-08",
+      "name": "Malik Ramazan"
+    },
+    {
+      "id": "client-1780923721796",
+      "domainExpiryDate": "2028-07-07",
+      "activeServices": [
+        "hosting",
+        "social_media_managing",
+        "seo_optimization",
+        "custom_content_strategy"
+      ],
+      "hostingProvider": "Namecheap",
+      "monthlyRecurringPrice": 0,
+      "email": "sales@aue.com.pk",
+      "phone": "+923484768026",
+      "notes": "",
+      "name": "Muhammad Usman",
+      "hostingExpiryDate": "2028-06-10",
+      "address": "Plot # 208, 209, Block A 1 China Scheme",
+      "domainName": "aue.com.pk",
+      "businessName": "Ahmad Usman Enterprises Private Limited",
+      "createdAt": "2026-06-08"
+    },
+    {
+      "id": "client-1781371266689",
+      "address": "Abubakar Road Shad Bagh Lahore.",
+      "monthlyRecurringPrice": 0,
+      "domainExpiryDate": "2029-01-18",
+      "email": "lasercuttingmaster@gmail.com",
+      "createdAt": "2026-06-13",
+      "domainName": "cuttingmaster.com",
+      "phone": "+923214500006",
+      "name": "Zain ul Abideen",
+      "notes": "",
+      "hostingExpiryDate": "2027-06-10",
+      "businessName": "Cutting Master",
+      "activeServices": [
+        "website_design",
+        "hosting",
+        "seo_optimization",
+        "graphic_designing",
+        "promotional_material"
+      ],
+      "hostingProvider": "Namecheap"
+    },
+    {
+      "id": "client-1781371464912",
+      "email": "info@alienterprisepk.com",
+      "name": "Sabir Ali",
+      "businessName": "Ali Enterprises Pakistan",
+      "phone": "+923214435375",
+      "createdAt": "2026-06-13",
+      "domainName": " alienterprisepk.com",
+      "hostingExpiryDate": "2027-06-10",
+      "activeServices": [
+        "software_development",
+        "website_design",
+        "hosting",
+        "social_media_managing",
+        "seo_optimization"
+      ],
+      "hostingProvider": "Namecheap",
+      "domainExpiryDate": "2028-02-26",
+      "notes": "",
+      "monthlyRecurringPrice": 0,
+      "address": "Basement 2-Bull Road, (Link, Brandreth Rd, Lahore"
+    },
+    {
+      "id": "client-1781675275301",
+      "activeServices": [],
+      "monthlyRecurringPrice": 0,
+      "domainName": "eaglemachinetools.com.pk",
+      "hostingProvider": "NameCheap",
+      "notes": "",
+      "address": "Ring Road Near Quaid E Azam Interchange, Lahore, Pakistan",
+      "domainExpiryDate": "2027-07-13",
+      "createdAt": "2026-06-17",
+      "email": "info@eaglemachinetools.com.pk",
+      "name": "Muhammad Salman",
+      "phone": "+92 321 8463447",
+      "hostingExpiryDate": "2027-07-13",
+      "businessName": "Eagle Machine Tools Pakistan."
+    },
+    {
+      "id": "client-1785847629720",
+      "name": "Mohsin Khan",
+      "hostingExpiryDate": "2027-09-12",
+      "email": "",
+      "monthlyRecurringPrice": 0,
+      "customerCode": "CUST-1081",
+      "address": "",
+      "businessName": "RMK Network",
+      "phone": "+92 300 8263333",
+      "taxNumber": "",
+      "notes": "",
+      "domainName": "https://rmknetwork.com/",
+      "domainExpiryDate": "2027-09-12",
+      "hostingProvider": "Cloudbase Namecheap Business Plan",
+      "createdAt": "2026-08-04",
+      "assignedServices": [],
+      "activeServices": []
+    },
+    {
+      "id": "client-1788862244944",
+      "email": "",
+      "customerCode": "CUST-4607",
+      "businessName": "ASG UK",
+      "phone": "+996 550 707 176",
+      "assignedServices": [],
+      "domainName": "https://asguk.co",
+      "domainExpiryDate": "",
+      "createdAt": "2026-09-08",
+      "hostingExpiryDate": "",
+      "name": "Abdul Sameeh",
+      "monthlyRecurringPrice": 0,
+      "taxNumber": "",
+      "hostingProvider": "",
+      "activeServices": [],
+      "notes": "Social Media Post4/Month",
+      "address": ""
+    },
+    {
+      "id": "client-1790751700574",
+      "notes": "",
+      "domainExpiryDate": "2026-09-02",
+      "hostingExpiryDate": "2026-09-02",
+      "createdAt": "2026-09-30",
+      "activeServices": [],
+      "businessName": "Packing Tape",
+      "assignedServices": [],
+      "customerCode": "CUST-2111",
+      "address": "Pakistan Mint Lahore, ",
+      "domainName": "packingtape.pk",
+      "name": "Muhammad Saeed",
+      "hostingProvider": "NameCheap",
+      "monthlyRecurringPrice": 0,
+      "email": "info@packingtape.pk",
+      "taxNumber": "",
+      "phone": "+92 321 4788338"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1780914281882",
+      "amountPaid": 28094,
+      "clientId": "client-1780912779311",
+      "dueDate": "2026-06-15",
+      "discount": 0,
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "issueDate": "2026-06-08",
+      "status": "Paid",
+      "items": [
+        {
+          "unitPrice": 9000,
+          "id": "1",
+          "quantity": 1,
+          "description": "Website Design & Development Balance"
+        },
+        {
+          "description": "Website Design & Development ",
+          "quantity": 1,
+          "id": "0.42332435263924595",
+          "unitPrice": 15000
+        },
+        {
+          "description": "Premium Custom Service Support",
+          "unitPrice": 4094,
+          "quantity": 1,
+          "id": "0.058126020308110427"
+        }
+      ],
+      "taxPercent": 0,
+      "total": 28094,
+      "lastPaymentDate": "2026-06-17",
+      "invoiceNumber": "SI-2026-970"
+    },
+    {
+      "id": "inv-1780923867292",
+      "status": "Paid",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "amountPaid": 54000,
+      "discount": 0,
+      "dueDate": "2026-06-23",
+      "total": 54000,
+      "invoiceNumber": "SI-2026-849",
+      "taxPercent": 0,
+      "clientId": "client-1780923721796",
+      "issueDate": "2026-06-08",
+      "lastPaymentDate": "2026-06-30",
+      "items": [
+        {
+          "id": "1",
+          "quantity": 1,
+          "unitPrice": 15000,
+          "description": "Website + Social media "
+        },
+        {
+          "description": "Business Cloud SSD Hosting 12 months ",
+          "quantity": 1,
+          "id": "0.6106831825138707",
+          "unitPrice": 39000
+        }
+      ]
+    },
+    {
+      "id": "inv-1781371597624",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "clientId": "client-1781371266689",
+      "discount": 0,
+      "status": "Paid",
+      "lastPaymentDate": "2026-07-04",
+      "taxPercent": 0,
+      "dueDate": "2026-07-10",
+      "total": 25000,
+      "issueDate": "2026-07-01",
+      "amountPaid": 25000,
+      "invoiceNumber": "SI-2026-205",
+      "items": [
+        {
+          "unitPrice": 25000,
+          "description": "Website Design & Development",
+          "id": "1",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "inv-1781371703185",
+      "discount": 0,
+      "dueDate": "2026-07-10",
+      "clientId": "client-1781371464912",
+      "invoiceNumber": "SI-2026-344",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "issueDate": "2026-07-01",
+      "taxPercent": 0,
+      "amountPaid": 20000,
+      "items": [
+        {
+          "quantity": 1,
+          "id": "1",
+          "description": "Website Design & Development",
+          "unitPrice": 20000
+        }
+      ],
+      "status": "Paid",
+      "lastPaymentDate": "2026-07-06",
+      "total": 20000
+    },
+    {
+      "id": "inv-1781675423899",
+      "amountPaid": 39000,
+      "discount": 0,
+      "items": [
+        {
+          "id": "1",
+          "description": "Business Hosting 50GB SSD + Domain Eaglemachinetools.com.pk",
+          "quantity": 1,
+          "unitPrice": 39000
+        }
+      ],
+      "clientId": "client-1781675275301",
+      "lastPaymentDate": "2026-07-17",
+      "status": "Paid",
+      "total": 39000,
+      "dueDate": "2026-07-02",
+      "issueDate": "2026-06-17",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "invoiceNumber": "SI-2026-736",
+      "taxPercent": 0
+    },
+    {
+      "id": "inv-1783062601565",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "status": "Paid",
+      "amountPaid": 20000,
+      "issueDate": "2026-07-03",
+      "discount": 0,
+      "total": 20000,
+      "dueDate": "2026-07-18",
+      "lastPaymentDate": "2026-07-04",
+      "clientId": "client-1",
+      "taxPercent": 0,
+      "invoiceNumber": "SI-2026-261",
+      "items": [
+        {
+          "unitPrice": 20000,
+          "description": "Website Maintenance and Technical Support Website Issue Diagnosis, Bug Fixes, and Troubleshooting Business Email Management, Configuration, and Troubleshooting Social Media Page Management and Technical Support Graphic Design Services (As Per Requirement) Regular Website Backup Creation and Backup Management Website Restoration from Backup in Case of Technical Issues or Data Loss Ongoing Monitoring and General Technical Support to Ensure Smooth Website Operations",
+          "quantity": 1,
+          "id": "item-1783062442756-service-1781687111621"
+        }
+      ]
+    },
+    {
+      "id": "inv-1783147607554",
+      "payments": [
+        {
+          "paymentDate": "2026-11-06",
+          "clientId": "client-1780912779311",
+          "invoiceId": "inv-1783147607554",
+          "paymentMethod": "Bank Transfer",
+          "createdAt": "2026-11-06T06:25:48.497Z",
+          "invoiceNumber": "SI-2026-359",
+          "id": "pay-1793946348497-x3yee",
+          "amount": 15000,
+          "notes": "Payment recorded"
+        }
+      ],
+      "status": "Paid",
+      "issueDate": "2026-07-04",
+      "items": [
+        {
+          "id": "item-1783147595633-service-1781687111621",
+          "quantity": 1,
+          "description": "Social Media 4 (4 posts/mo)",
+          "unitPrice": 15000
+        }
+      ],
+      "taxPercent": 0,
+      "dueDate": "2026-07-10",
+      "total": 15000,
+      "lastPaymentDate": "2026-11-06",
+      "clientId": "client-1780912779311",
+      "amountPaid": 15000,
+      "discount": 0,
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "includePreviousBalance": true,
+      "invoiceNumber": "SI-2026-359"
+    },
+    {
+      "id": "inv-1783147694800",
+      "amountPaid": 15000,
+      "lastPaymentDate": "2026-07-09",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "invoiceNumber": "SI-2026-735",
+      "issueDate": "2026-07-04",
+      "total": 15000,
+      "items": [
+        {
+          "id": "item-1783147595633-service-1781687111621",
+          "description": "Social Media 4 (4 posts/mo)",
+          "quantity": 1,
+          "unitPrice": 15000
+        }
+      ],
+      "clientId": "client-1780923721796",
+      "status": "Paid",
+      "taxPercent": 0,
+      "discount": 0,
+      "dueDate": "2026-07-10"
+    },
+    {
+      "id": "inv-1785840161352",
+      "discount": 0,
+      "taxPercent": 0,
+      "clientId": "client-1781371266689",
+      "lastPaymentDate": "2026-08-03",
+      "status": "Paid",
+      "invoiceNumber": "SI-2026-629",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "items": [
+        {
+          "quantity": 1,
+          "unitPrice": 25000,
+          "description": "Website Maintenance ",
+          "id": "item-1785839923532-service-1781687111621"
+        }
+      ],
+      "dueDate": "2026-08-19",
+      "amountPaid": 25000,
+      "total": 25000,
+      "issueDate": "2026-08-01"
+    },
+    {
+      "id": "inv-1785840225688",
+      "lastPaymentDate": "2026-08-03",
+      "total": 40000,
+      "clientId": "client-1780923721796",
+      "discount": 0,
+      "items": [
+        {
+          "id": "item-1785839923532-service-1781687111621",
+          "unitPrice": 25000,
+          "quantity": 1,
+          "description": "Website Maintenance "
+        },
+        {
+          "id": "item-1785840220055-service-1781687111621",
+          "quantity": 1,
+          "unitPrice": 15000,
+          "description": "Social Media 4 (4 posts/mo)"
+        }
+      ],
+      "taxPercent": 0,
+      "amountPaid": 40000,
+      "issueDate": "2026-08-01",
+      "invoiceNumber": "SI-2026-639",
+      "notes": "Standard 15 days payment terms. Please settle in cash, check, or bank wire transfer.",
+      "status": "Paid",
+      "dueDate": "2026-08-19"
+    },
+    {
+      "id": "inv-1785844359359",
+      "status": "Paid",
+      "issueDate": "2026-08-04",
+      "amountPaid": 20000,
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "includePreviousBalance": false,
+      "clientId": "client-1781371464912",
+      "discount": 0,
+      "payments": [
+        {
+          "invoiceNumber": "SI-2026-165",
+          "paymentDate": "2026-08-05",
+          "paymentMethod": "Bank Transfer",
+          "clientId": "client-1781371464912",
+          "amount": 20000,
+          "notes": "Payment recorded",
+          "id": "pay-1788507409665-ugkiq",
+          "invoiceId": "inv-1785844359359",
+          "createdAt": "2026-09-04T07:36:49.665Z"
+        }
+      ],
+      "items": [
+        {
+          "id": "1",
+          "unitPrice": 20000,
+          "description": "Website Maintenance + Social Media",
+          "quantity": 1
+        }
+      ],
+      "invoiceNumber": "SI-2026-165",
+      "lastPaymentDate": "2026-08-05",
+      "dueDate": "2026-08-19",
+      "taxPercent": 0,
+      "total": 20000
+    },
+    {
+      "id": "inv-1785844499472",
+      "taxPercent": 0,
+      "lastPaymentDate": "2026-08-04",
+      "payments": [
+        {
+          "notes": "Payment recorded",
+          "id": "pay-1785846821575-ftjpb",
+          "invoiceId": "inv-1785844499472",
+          "paymentMethod": "Bank Transfer",
+          "amount": 20000,
+          "createdAt": "2026-08-04T12:33:41.575Z",
+          "invoiceNumber": "SI-2026-770",
+          "clientId": "client-1",
+          "paymentDate": "2026-08-04"
+        }
+      ],
+      "total": 20000,
+      "items": [
+        {
+          "quantity": 1,
+          "description": "Website Maintenance Facebook, Instagram, Linkedin",
+          "id": "1",
+          "unitPrice": 20000
+        }
+      ],
+      "status": "Paid",
+      "issueDate": "2026-08-04",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "invoiceNumber": "SI-2026-770",
+      "dueDate": "2026-08-19",
+      "includePreviousBalance": false,
+      "amountPaid": 20000,
+      "discount": 0,
+      "clientId": "client-1"
+    },
+    {
+      "id": "inv-1787032957539",
+      "invoiceNumber": "SI-2026-713",
+      "clientId": "client-1785847629720",
+      "includePreviousBalance": false,
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "amountPaid": 39000,
+      "discount": 0,
+      "lastPaymentDate": "2026-11-06",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "1",
+          "quantity": 1,
+          "unitPrice": 39000,
+          "description": "Stellar Business Web Hosting Plan - Server CPU: Intel Xeon-based infrastructure (exact dedicated vCPU allocation is not publicly specified)"
+        }
+      ],
+      "payments": [
+        {
+          "paymentDate": "2026-11-06",
+          "clientId": "client-1785847629720",
+          "id": "pay-1793944260054-o88pp",
+          "notes": "Payment recorded",
+          "invoiceNumber": "SI-2026-713",
+          "amount": 39000,
+          "paymentMethod": "Bank Transfer",
+          "createdAt": "2026-11-06T05:51:00.054Z",
+          "invoiceId": "inv-1787032957539"
+        }
+      ],
+      "taxPercent": 0,
+      "dueDate": "2026-09-02",
+      "issueDate": "2026-08-18",
+      "total": 39000
+    },
+    {
+      "id": "inv-1788505721405",
+      "amountPaid": 15000,
+      "discount": 0,
+      "clientId": "client-1780912779311",
+      "issueDate": "2026-09-04",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "dueDate": "2026-09-19",
+      "items": [
+        {
+          "description": "Website maintenance and FB Instagram Posting - (4 allocated posts/mo)",
+          "quantity": 1,
+          "unitPrice": 15000,
+          "id": "1"
+        }
+      ],
+      "total": 15000,
+      "invoiceNumber": "SI-2026-673",
+      "includePreviousBalance": true,
+      "status": "Paid",
+      "lastPaymentDate": "2026-11-06",
+      "taxPercent": 0,
+      "payments": [
+        {
+          "invoiceId": "inv-1788505721405",
+          "amount": 15000,
+          "clientId": "client-1780912779311",
+          "createdAt": "2026-11-06T06:26:02.311Z",
+          "id": "pay-1793946362311-5j7nk",
+          "invoiceNumber": "SI-2026-673",
+          "paymentDate": "2026-11-06",
+          "notes": "Payment recorded",
+          "paymentMethod": "Bank Transfer"
+        }
+      ]
+    },
+    {
+      "id": "inv-1788505899439",
+      "items": [
+        {
+          "unitPrice": 20000,
+          "id": "0.4383144897083019",
+          "quantity": 1,
+          "description": "Social Media (Facebook, Instagram) - (4 allocated posts/mo)"
+        }
+      ],
+      "amountPaid": 20000,
+      "includePreviousBalance": false,
+      "clientId": "client-1",
+      "invoiceNumber": "SI-2026-344",
+      "lastPaymentDate": "2026-09-08",
+      "total": 20000,
+      "discount": 0,
+      "payments": [
+        {
+          "clientId": "client-1",
+          "notes": "Payment recorded",
+          "amount": 20000,
+          "invoiceNumber": "SI-2026-344",
+          "paymentDate": "2026-09-08",
+          "invoiceId": "inv-1788505899439",
+          "paymentMethod": "Bank Transfer",
+          "id": "pay-1788861521880-q4t2o",
+          "createdAt": "2026-09-08T09:58:41.880Z"
+        }
+      ],
+      "status": "Paid",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "taxPercent": 0,
+      "dueDate": "2026-09-19",
+      "issueDate": "2026-09-04"
+    },
+    {
+      "id": "inv-1788506057474",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "invoiceNumber": "SI-2026-792",
+      "payments": [
+        {
+          "clientId": "client-1781371266689",
+          "invoiceNumber": "SI-2026-792",
+          "notes": "Payment recorded",
+          "paymentMethod": "Bank Transfer",
+          "paymentDate": "2026-09-04",
+          "id": "pay-1788506089306-w26kt",
+          "amount": 25000,
+          "createdAt": "2026-09-04T07:14:49.306Z",
+          "invoiceId": "inv-1788506057474"
+        }
+      ],
+      "dueDate": "2026-09-19",
+      "taxPercent": 0,
+      "includePreviousBalance": false,
+      "clientId": "client-1781371266689",
+      "amountPaid": 25000,
+      "lastPaymentDate": "2026-09-04",
+      "status": "Paid",
+      "discount": 0,
+      "total": 25000,
+      "items": [
+        {
+          "description": "Website Maintinance - Two Websites\nCuttingMaster+Ahmad Float Switch",
+          "quantity": 1,
+          "unitPrice": 25000,
+          "id": "1"
+        }
+      ],
+      "issueDate": "2026-09-04"
+    },
+    {
+      "id": "inv-1788506137195",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "status": "Paid",
+      "invoiceNumber": "SI-2026-389",
+      "amountPaid": 15000,
+      "payments": [
+        {
+          "notes": "Payment recorded",
+          "id": "pay-1788861566996-5ra38",
+          "paymentMethod": "Bank Transfer",
+          "invoiceNumber": "SI-2026-389",
+          "amount": 15000,
+          "invoiceId": "inv-1788506137195",
+          "clientId": "client-1780923721796",
+          "paymentDate": "2026-09-08",
+          "createdAt": "2026-09-08T09:59:26.996Z"
+        }
+      ],
+      "issueDate": "2026-09-04",
+      "includePreviousBalance": false,
+      "discount": 0,
+      "dueDate": "2026-09-19",
+      "total": 15000,
+      "clientId": "client-1780923721796",
+      "taxPercent": 0,
+      "items": [
+        {
+          "quantity": 1,
+          "unitPrice": 15000,
+          "description": "Website maintenance and FB Instagram Posting - (4 allocated posts/mo)",
+          "id": "1"
+        }
+      ],
+      "lastPaymentDate": "2026-09-08"
+    },
+    {
+      "id": "inv-1788507434821",
+      "status": "Paid",
+      "items": [
+        {
+          "unitPrice": 20000,
+          "quantity": 1,
+          "id": "1",
+          "description": "Social Media (Facebook, Instagram) - (4 allocated posts/mo)"
+        }
+      ],
+      "includePreviousBalance": false,
+      "clientId": "client-1781371464912",
+      "amountPaid": 20000,
+      "issueDate": "2026-09-04",
+      "discount": 0,
+      "total": 20000,
+      "payments": [
+        {
+          "invoiceId": "inv-1788507434821",
+          "paymentDate": "2026-09-04",
+          "createdAt": "2026-09-04T10:21:07.463Z",
+          "clientId": "client-1781371464912",
+          "amount": 20000,
+          "invoiceNumber": "SI-2026-514",
+          "notes": "Payment recorded",
+          "paymentMethod": "Bank Transfer",
+          "id": "pay-1788517267463-ef2mj"
+        }
+      ],
+      "lastPaymentDate": "2026-09-04",
+      "taxPercent": 0,
+      "dueDate": "2026-09-19",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "invoiceNumber": "SI-2026-514"
+    },
+    {
+      "id": "inv-1788861735961",
+      "includePreviousBalance": true,
+      "taxPercent": 0,
+      "issueDate": "2026-08-04",
+      "items": [
+        {
+          "description": "Website maintenance and FB Instagram Posting - (4 allocated posts/mo)",
+          "quantity": 1,
+          "unitPrice": 15000,
+          "id": "1"
+        }
+      ],
+      "total": 15000,
+      "clientId": "client-1780912779311",
+      "invoiceNumber": "SI-2026-249",
+      "dueDate": "2026-09-23",
+      "lastPaymentDate": "2026-12-05",
+      "discount": 0,
+      "payments": [
+        {
+          "notes": "Payment recorded",
+          "invoiceId": "inv-1788861735961",
+          "createdAt": "2026-11-06T06:26:23.817Z",
+          "paymentMethod": "Bank Transfer",
+          "amount": 5000,
+          "paymentDate": "2026-11-06",
+          "id": "pay-1793946383817-kcjjn",
+          "invoiceNumber": "SI-2026-249",
+          "clientId": "client-1780912779311"
+        },
+        {
+          "paymentDate": "2026-12-05",
+          "invoiceId": "inv-1788861735961",
+          "createdAt": "2026-12-05T08:04:12.051Z",
+          "id": "pay-1796457852051-9pzkr",
+          "amount": 10000,
+          "notes": "Payment recorded",
+          "invoiceNumber": "SI-2026-249",
+          "paymentMethod": "Bank Transfer",
+          "clientId": "client-1780912779311"
+        }
+      ],
+      "status": "Paid",
+      "amountPaid": 15000,
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash."
+    },
+    {
+      "id": "inv-1790751811986",
+      "invoiceNumber": "SI-2026-759",
+      "total": 20000,
+      "payments": [
+        {
+          "paymentDate": "2026-11-06",
+          "invoiceId": "inv-1790751811986",
+          "createdAt": "2026-11-06T05:51:21.439Z",
+          "clientId": "client-1790751700574",
+          "id": "pay-1793944281439-gdc4m",
+          "notes": "Payment recorded",
+          "paymentMethod": "Bank Transfer",
+          "invoiceNumber": "SI-2026-759",
+          "amount": 20000
+        }
+      ],
+      "taxPercent": 0,
+      "issueDate": "2026-09-30",
+      "items": [
+        {
+          "unitPrice": 20000,
+          "description": "Premium Stellar Plus Web Hosting - Server CPU: Intel Xeon-based shared server hardware (exact CPU allocation per account not publicly specified)",
+          "quantity": 1,
+          "id": "1"
+        }
+      ],
+      "dueDate": "2026-10-30",
+      "includePreviousBalance": false,
+      "notes": "Standard 0 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "lastPaymentDate": "2026-11-06",
+      "clientId": "client-1790751700574",
+      "amountPaid": 20000,
+      "status": "Paid",
+      "discount": 0
+    },
+    {
+      "id": "inv-1793944465384",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "clientId": "client-1781371266689",
+      "taxPercent": 0,
+      "includePreviousBalance": false,
+      "discount": 0,
+      "status": "Unpaid",
+      "dueDate": "2026-11-21",
+      "invoiceNumber": "SI-2026-575",
+      "total": 25000,
+      "issueDate": "2026-11-06",
+      "payments": [],
+      "items": [
+        {
+          "description": "Website Maintinance - Two Websites\nCuttingMaster+Ahmad Float Switch",
+          "id": "0.25704015048659956",
+          "quantity": 1,
+          "unitPrice": 25000
+        }
+      ],
+      "amountPaid": 0
+    },
+    {
+      "id": "inv-1793946000416",
+      "invoiceNumber": "SI-2026-289",
+      "amountPaid": 0,
+      "dueDate": "2026-11-21",
+      "clientId": "client-1",
+      "discount": 0,
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "payments": [],
+      "status": "Unpaid",
+      "items": [
+        {
+          "description": "Website maintenance and social media  - Website update and maintenance",
+          "quantity": 1,
+          "id": "1",
+          "unitPrice": 20000
+        }
+      ],
+      "taxPercent": 0,
+      "total": 20000,
+      "includePreviousBalance": false,
+      "issueDate": "2026-11-06"
+    },
+    {
+      "id": "inv-1793946190355",
+      "lastPaymentDate": "2026-12-05",
+      "items": [
+        {
+          "unitPrice": 15000,
+          "quantity": 1,
+          "id": "1",
+          "description": "Website maintenance and FB Instagram Posting - (4 allocated posts/mo)"
+        }
+      ],
+      "issueDate": "2026-11-06",
+      "total": 15000,
+      "clientId": "client-1780923721796",
+      "dueDate": "2026-11-21",
+      "amountPaid": 15000,
+      "invoiceNumber": "SI-2026-614",
+      "discount": 0,
+      "payments": [
+        {
+          "invoiceNumber": "SI-2026-614",
+          "paymentDate": "2026-12-05",
+          "invoiceId": "inv-1793946190355",
+          "amount": 15000,
+          "paymentMethod": "Bank Transfer",
+          "clientId": "client-1780923721796",
+          "createdAt": "2026-12-05T08:05:57.008Z",
+          "id": "pay-1796457957008-1e6qp",
+          "notes": "Payment recorded"
+        }
+      ],
+      "taxPercent": 0,
+      "includePreviousBalance": false,
+      "status": "Paid",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash."
+    },
+    {
+      "id": "inv-1793946435540",
+      "lastPaymentDate": "2026-12-05",
+      "discount": 0,
+      "dueDate": "2026-11-21",
+      "clientId": "client-1780912779311",
+      "status": "Paid",
+      "taxPercent": 0,
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "invoiceNumber": "SI-2026-765",
+      "items": [
+        {
+          "unitPrice": 15000,
+          "id": "1",
+          "quantity": 1,
+          "description": "Website maintenance and FB Instagram Posting - (4 allocated posts/mo)"
+        }
+      ],
+      "includePreviousBalance": true,
+      "amountPaid": 15000,
+      "issueDate": "2026-11-06",
+      "payments": [
+        {
+          "paymentMethod": "Bank Transfer",
+          "clientId": "client-1780912779311",
+          "paymentDate": "2026-12-05",
+          "invoiceNumber": "SI-2026-765",
+          "createdAt": "2026-12-05T08:03:42.246Z",
+          "invoiceId": "inv-1793946435540",
+          "notes": "Payment recorded",
+          "amount": 15000,
+          "id": "pay-1796457822246-j2bx4"
+        }
+      ],
+      "total": 15000
+    },
+    {
+      "id": "inv-1793946593662",
+      "payments": [
+        {
+          "id": "pay-1793946610813-n23vt",
+          "amount": 20000,
+          "createdAt": "2026-11-06T06:30:10.814Z",
+          "clientId": "client-1781371464912",
+          "invoiceNumber": "SI-2026-717",
+          "invoiceId": "inv-1793946593662",
+          "paymentDate": "2026-11-06",
+          "notes": "Payment recorded",
+          "paymentMethod": "Bank Transfer"
+        }
+      ],
+      "issueDate": "2026-11-06",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "status": "Paid",
+      "dueDate": "2026-11-21",
+      "taxPercent": 0,
+      "invoiceNumber": "SI-2026-717",
+      "total": 20000,
+      "lastPaymentDate": "2026-11-06",
+      "amountPaid": 20000,
+      "clientId": "client-1781371464912",
+      "discount": 0,
+      "includePreviousBalance": false,
+      "items": [
+        {
+          "id": "1",
+          "quantity": 1,
+          "unitPrice": 20000,
+          "description": "Social Media (Facebook, Instagram) - (4 allocated posts/mo)"
+        }
+      ]
+    },
+    {
+      "id": "inv-1796457883057",
+      "dueDate": "2026-12-20",
+      "total": 15000,
+      "payments": [],
+      "status": "Unpaid",
+      "includePreviousBalance": false,
+      "items": [
+        {
+          "description": "Website maintenance and FB Instagram Posting - (4 allocated posts/mo)",
+          "unitPrice": 15000,
+          "quantity": 1,
+          "id": "1"
+        }
+      ],
+      "amountPaid": 0,
+      "taxPercent": 0,
+      "invoiceNumber": "SI-2026-388",
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "discount": 0,
+      "issueDate": "2026-12-05",
+      "clientId": "client-1780912779311"
+    },
+    {
+      "id": "inv-1796458005368",
+      "amountPaid": 0,
+      "invoiceNumber": "SI-2026-267",
+      "includePreviousBalance": false,
+      "notes": "Standard 15 days payment terms. Please settle via bank transfer, cheque, or cash.",
+      "payments": [],
+      "discount": 0,
+      "dueDate": "2026-12-20",
+      "items": [
+        {
+          "id": "1",
+          "description": "SEO Management Package - Off-page & on-page search engine indexing, keyword tracking, and weekly rank audits.",
+          "unitPrice": 15000,
+          "quantity": 1
+        }
+      ],
+      "clientId": "client-1780923721796",
+      "total": 15000,
+      "status": "Unpaid",
+      "issueDate": "2026-12-05",
+      "taxPercent": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "service-1785848334214",
+      "description": "CPU Allocation: 100% CPU limit; burst up to 400%\nRAM: 2 GB physical memory\nStorage: 50 GB Cloud Storage\nBandwidth: Unmetered\nEntry Processes: 40\nI/O: 50 MB/s\nInfrastructure: Cloud Storage + VM-based infrastructure\nSecurity: Imunify360\nBest For: Busier websites, WooCommerce, and more resource-demanding applications",
+      "name": "Stellar Business Web Hosting Plan",
+      "specs": "Server CPU: Intel Xeon-based infrastructure (exact dedicated vCPU allocation is not publicly specified)",
+      "price": 39000,
+      "type": "Web Hosting",
+      "createdAt": "2026-08-04"
+    },
+    {
+      "id": "service-1788505625436",
+      "description": "4 Post every Month",
+      "allocatedPosts": 4,
+      "type": "Social Media",
+      "createdAt": "2026-09-04",
+      "price": 15000,
+      "name": "Website maintenance and FB Instagram Posting"
+    },
+    {
+      "id": "service-1788506038345",
+      "name": "Website Maintinance",
+      "price": 25000,
+      "createdAt": "2026-09-04",
+      "type": "Website Development",
+      "description": "Two Websites\nCuttingMaster+Ahmad Float Switch"
+    },
+    {
+      "id": "service-1793945954154",
+      "createdAt": "2026-11-06",
+      "name": "Website maintenance and social media ",
+      "description": "Website update and maintenance",
+      "type": "Website Development",
+      "price": 20000
+    },
+    {
+      "id": "service-analytics",
+      "type": "Google Analytics",
+      "createdAt": "2026-06-01",
+      "description": "Advanced traffic tracking, custom customer event conversions setups, and reporting flow dashboards.",
+      "price": 8000,
+      "name": "Google Analytics Setup & Audits"
+    },
+    {
+      "id": "service-hosting",
+      "name": "Premium Stellar Plus Web Hosting",
+      "price": 25000,
+      "specs": "Server CPU: Intel Xeon-based shared server hardware (exact CPU allocation per account not publicly specified)",
+      "description": "CPU Allocation: 50% CPU limit; burst up to 200%\nRAM: 2 GB physical memory\nStorage: Unmetered SSD\nBandwidth: Unmetered\nEntry Processes: 30\nI/O: 50 MB/s\nWeb Server: Apache / CloudLinux\nInfrastructure: Shared physical server; Cloud Storage availability depends on datacenter",
+      "type": "Web Hosting",
+      "createdAt": "2026-06-01"
+    },
+    {
+      "id": "service-search-console",
+      "type": "Google Search Console",
+      "price": 5000,
+      "name": "Google Search Console Configuration",
+      "description": "XML sitemaps registration, backend search schema configuration, indexing crawlers checks, and broken URL fixes.",
+      "createdAt": "2026-06-01"
+    },
+    {
+      "id": "service-seo",
+      "type": "SEO",
+      "price": 15000,
+      "createdAt": "2026-06-01",
+      "description": "Off-page & on-page search engine indexing, keyword tracking, and weekly rank audits.",
+      "name": "SEO Management Package"
+    },
+    {
+      "id": "service-social-media",
+      "name": "Social Media (Facebook, Instagram)",
+      "createdAt": "2026-06-01",
+      "type": "Social Media",
+      "price": 20000,
+      "description": "Creating high-performance visual brand posts on Facebook and Instagram with custom content copy.",
+      "allocatedPosts": 4
+    },
+    {
+      "id": "service-web-development",
+      "description": "Bespoke custom UI layout designs built cleanly with modern React / Tailwind / TypeScript frameworks.",
+      "price": 55000,
+      "type": "Website Development",
+      "createdAt": "2026-06-01",
+      "name": "Website Development Model Custom"
+    }
+  ],
+  "companyDetails": {
+    "address": "254 LDA, Ali Street, Janipura, Baghbanpura Lahore.",
+    "name": "Style Inn",
+    "phone": "+923004365578",
+    "email": "info@styleinn.co.uk"
+  },
+  "exportDate": "2026-12-05T11:06:07.710Z",
+  "system": "StyleInn Accounting System"
+}
